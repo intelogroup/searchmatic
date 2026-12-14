@@ -15,7 +15,7 @@ async function inspectWithDrizzle() {
       port: 6543,
       database: 'postgres',
       username: 'postgres.qzvfufadiqmizrozejci',
-      password: 'Goldyear2023#$25',
+      password: process.env.DB_PASSWORD,
       ssl: 'require',
       prepare: false,
       max: 10

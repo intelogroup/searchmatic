@@ -8,7 +8,7 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 // Test user credentials
 const TEST_USER = {
   email: 'test.user@example.com',
-  password: 'TestPassword123!'
+  password: process.env.TEST_USER_PASSWORD
 };
 
 // JWT Key Information for reference

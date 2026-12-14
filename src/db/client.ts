@@ -9,7 +9,7 @@ export const client = postgres({
   port: 6543,
   database: 'postgres',
   username: 'postgres.qzvfufadiqmizrozejci',
-  password: 'Goldyear2023#$25',
+  password: process.env.DB_PASSWORD,
   ssl: 'require',
   prepare: false, // Required for pooled connections
   max: 10 // Connection pool size

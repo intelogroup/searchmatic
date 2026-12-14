@@ -4,7 +4,7 @@
 The Supabase MCP (Model Context Protocol) server provides enhanced access to Supabase services, allowing for better integration with AI tools and automated workflows.
 
 ## Prerequisites
-- Supabase Access Token: `sbp_ec0c7e042a9d8c2aea396e5042955f477203929e`
+- Supabase Access Token: `ROTATED_REMOVED`
 - Project Reference: `qzvfufadiqmizrozejci`
 - Supabase URL: `https://qzvfufadiqmizrozejci.supabase.co`
 
@@ -28,7 +28,7 @@ Create a `.mcp/config.json` file:
       "args": ["@modelcontextprotocol/server-supabase"],
       "env": {
         "SUPABASE_URL": "https://qzvfufadiqmizrozejci.supabase.co",
-        "SUPABASE_ACCESS_TOKEN": "sbp_ec0c7e042a9d8c2aea396e5042955f477203929e",
+        "SUPABASE_ACCESS_TOKEN": "ROTATED_REMOVED",
         "SUPABASE_PROJECT_REF": "qzvfufadiqmizrozejci"
       }
     }
@@ -41,7 +41,7 @@ Add to `.env`:
 ```bash
 # MCP Server Configuration
 MCP_SUPABASE_URL=https://qzvfufadiqmizrozejci.supabase.co
-MCP_SUPABASE_ACCESS_TOKEN=sbp_ec0c7e042a9d8c2aea396e5042955f477203929e
+MCP_SUPABASE_ACCESS_TOKEN=ROTATED_REMOVED
 MCP_SUPABASE_PROJECT_REF=qzvfufadiqmizrozejci
 ```
 
